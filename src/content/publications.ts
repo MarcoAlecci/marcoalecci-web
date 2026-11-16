@@ -2,6 +2,24 @@ import type { Publication } from "$lib/utils/utils";
 
 export const publications: Publication[] = [
   {
+    title     : "IoTPwnBench: A Synthetic Benchmark for IoT Firmware Security Analysis",
+    url       : "https://arxiv.org/abs/2611.15316",
+    authors   : [
+      { name: "Luca", surname: "Ferrari" },
+      { name: "Marco", surname: "Alecci" },
+      { name: "Luca", surname: "Verderame" },
+      { name: "Jacques", surname: "Klein" },
+      { name: "Francesco", surname: "Pagano" }
+    ],
+    venue     : {
+      name        : "arXiv",
+      acronym     : "arXiv",
+      fullName    : "arXiv",
+      date        : "2026-11-11",
+      type        : "Preprint"
+    }
+  },
+  {
     title     : "MiniZoo: An Evolving Dataset of Mini Apps for the Research Community",
     url       : "https://arxiv.org/abs/2611.13125",
     authors   : [
@@ -58,7 +76,7 @@ export const publications: Publication[] = [
   },
   {
     title     : "Secrets Unlocked: Evaluating LLMs for Secrets Detection in Android Apps",
-    url       : "https://arxiv.org/abs/2510.18601",
+    url       : "https://doi.org/10.1145/3832140",
     coAuthors : [
       { name: "Jordan"        , surname: "Samhi"        },
       { name: "Tegawende F."  , surname: "Bissyande"    },
