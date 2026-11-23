@@ -156,6 +156,14 @@ export const service: Service[] = [
       {
         name       : "SubReviewer",
         conference : {
+          name : "FSE 2027",
+          url  : "https://conf.researchr.org/home/fse-2027",
+          date : "2026"
+        }
+      },
+      {
+        name       : "SubReviewer",
+        conference : {
           name : "ICSE 2027",
           url  : "https://conf.researchr.org/home/icse-2027",
           date : "2027-04-25"
