@@ -65,6 +65,23 @@ export const service: Service[] = [
         name       : "Reviewer",
         years      : [2026],
         conference : {
+          name : "[JSS] - Journal of Systems and Software",
+          url  : "https://www.sciencedirect.com/journal/journal-of-systems-and-software",
+        }
+      },
+      {
+        name       : "Reviewer",
+        years      : [2026],
+        conference : {
+          name : "[JSEP] - Journal of Software: Evolution and Process",
+          url  : "https://onlinelibrary.wiley.com/journal/20477481",
+        }
+      },
+
+      {
+        name       : "Reviewer",
+        years      : [2026],
+        conference : {
           name : "[TDSC] - IEEE Transactions on Dependable and Secure Computing",
           url  : "https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=8858",
         }

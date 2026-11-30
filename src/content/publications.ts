@@ -85,7 +85,7 @@ export const publications: Publication[] = [
     venue     : {
       name        : "ISSTA 2026",
       acronym     : "ISSTA",
-      fullName    : "Proceedings of the ACM SIGSOFT International Symposium on Software Testing and Analysis",
+      fullName    : "Proceedings of the ACM on Software Engineering, Vol. 3, ISSTA",
       date        : "2026-10-03",
       type        : "Conference",
       location    : "Oakland",
@@ -201,7 +201,7 @@ export const publications: Publication[] = [
       name        : "TOSEM",
       acronym     : "TOSEM",
       fullName    : "ACM Transactions on Software Engineering and Methodology",
-      date        : "2026-01-01",
+      date        : "2026-07-11",
       type        : "Journal"
     },
   },
