@@ -10,7 +10,7 @@ export const profile = {
     "University of Luxembourg",
     "Software Engineering & Cybersecurity"
   ],
-  avatar: "/marcoalecci.webp",
+  avatar: "/marcoalecci-2026.png",
   email: "marco.alecci@uni.lu",
   bio:
     "I am a Research Associate (PostDoc) at the University of Luxembourg, conducting research at the intersection of software engineering, cybersecurity, and AI. I am a member of the Trustworthy Software Engineering (TruX) Research Group at the Interdisciplinary Centre for Security, Reliability and Trust (SnT). My work mainly focuses on combining traditional software analysis techniques, such as static analysis, with newer AI methods, including LLMs, to make Android app analysis more practical, contextual, and useful for security tasks. \n\n I obtained my Ph.D. from the University of Luxembourg under the supervision of Prof. Dr. Jacques Klein and Prof. Dr. Tegawendé F. Bissyandé.",
