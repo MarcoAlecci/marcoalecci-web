@@ -6,6 +6,14 @@ export const service: Service[] = [
     title       : "Conference PC Member",
     instances   : [
       {
+        name       : "PC Member",
+        conference : {
+          name : "SecDev 2027 — Research Papers",
+          url  : "https://conf.researchr.org/committee/secdev-2027/secdev-2027-papers-program-committee",
+          date : "2027-07-12"
+        }
+      },
+      {
         name       : "Committee Member",
         conference : {
           name : "MSR 2027 — Mining Challenge",
