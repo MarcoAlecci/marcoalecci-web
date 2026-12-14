@@ -12,7 +12,8 @@
     return `${months[date.getMonth()]} ${date.getFullYear()}`;
   };
 
-  const formatMonthPeriod = (period: { start: string | Date; end?: string | Date }) => {
+  const formatMonthPeriod = (period: { start: string | Date; end?: string | Date }, status?: string) => {
+    if (status === "Incoming") return `Expected start: ${formatMonth(period.start)}`;
     return `${formatMonth(period.start)} - ${period.end ? formatMonth(period.end) : "now"}`;
   };
 </script>
@@ -38,7 +39,7 @@
                       {/if}
                       <div>
                         <p class="text-xs uppercase tracking-[0.25em] text-muted">
-                          {item.period ? formatMonthPeriod(item.period) : item.level}
+                          {item.period ? formatMonthPeriod(item.period, item.status) : item.level}
                         </p>
                         <h3 class="mt-2 text-2xl font-sans font-semibold">{item.name} {item.surname}</h3>
                         <div class="mt-3 flex flex-wrap gap-2">
@@ -83,7 +84,7 @@
                       {/if}
                       <div>
                         <p class="text-xs uppercase tracking-[0.25em] text-muted">
-                          {item.period ? formatMonthPeriod(item.period) : item.level}
+                          {item.period ? formatMonthPeriod(item.period, item.status) : item.level}
                         </p>
                         <h3 class="mt-2 text-2xl font-sans font-semibold">{item.name} {item.surname}</h3>
                         <div class="mt-3 flex flex-wrap gap-2">

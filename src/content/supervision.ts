@@ -77,6 +77,18 @@ export const supervision: { masters: Student[]; phd: Student[] } = {
   ],
   phd: [
     {
+      id: "aslan-kazimov-phd",
+      name: "Aslan",
+      surname: "Kazimov",
+      level: "PhD",
+      period: {
+        start: "2027-01-15"
+      },
+      status: "Incoming",
+      role: "PhD student",
+      topic: "Agentic Software Engineering for Android App Analysis"
+    },
+    {
       id: "yidan-wang",
       name: "Yidan",
       surname: "Wang",

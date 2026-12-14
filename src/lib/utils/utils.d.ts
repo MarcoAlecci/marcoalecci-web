@@ -124,7 +124,7 @@ export interface Student {
   name: string;
   surname: string;
   level: "Master" | "PhD";
-  status?: "Current" | "Completed";
+  status?: "Incoming" | "Current" | "Completed";
   program?: string;
   school?: School;
   period?: Period;
