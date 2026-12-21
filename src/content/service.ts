@@ -16,6 +16,14 @@ export const service: Service[] = [
       {
         name       : "Committee Member",
         conference : {
+          name : "MOBILESoft 2027",
+          url  : "https://conf.researchr.org/track/mobilesoft-2027/mobilesoft-2027-research-track",
+          date : "2027"
+        }
+      },
+      {
+        name       : "Committee Member",
+        conference : {
           name : "MSR 2027 — Mining Challenge",
           url  : "https://2027.msrconf.org/committee/msr-2027-mining-challenge-mining-challenge",
           date : "2027-04-26"
@@ -148,6 +156,14 @@ export const service: Service[] = [
     id          : "conferenceOrganization",
     title       : "Conference Organizing Committee",
     instances   : [
+      {
+        name       : "Process Chair",
+        conference : {
+          name : "ISSTA 2027",
+          url  : "https://conf.researchr.org/committee/issta-2027/issta-2027-organizing-committee",
+          date : "2027-09-07"
+        }
+      },
       {
         name       : "Web & Publicity Chair",
         conference : {

@@ -21,7 +21,12 @@ export const groupByYear = <T>(items: T[], getDate: (item: T) => string | Date |
 
   items.forEach((item) => {
     const date = getDate(item);
-    const year = date ? new Date(date).getFullYear().toString() : "Other";
+    let year = "Other";
+    if (typeof date === "string" && /^\d{4}$/.test(date)) {
+      year = date;
+    } else if (date) {
+      year = new Date(date).getFullYear().toString();
+    }
     const bucket = groups.get(year) || [];
     bucket.push(item);
     groups.set(year, bucket);
