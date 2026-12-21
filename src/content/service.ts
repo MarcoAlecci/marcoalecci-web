@@ -8,13 +8,13 @@ export const service: Service[] = [
       {
         name       : "PC Member",
         conference : {
-          name : "SecDev 2027 — Research Papers",
+          name : "SecDev 2027",
           url  : "https://conf.researchr.org/committee/secdev-2027/secdev-2027-papers-program-committee",
           date : "2027-07-12"
         }
       },
       {
-        name       : "Committee Member",
+        name       : "PC Member",
         conference : {
           name : "MOBILESoft 2027",
           url  : "https://conf.researchr.org/track/mobilesoft-2027/mobilesoft-2027-research-track",
@@ -22,7 +22,7 @@ export const service: Service[] = [
         }
       },
       {
-        name       : "Committee Member",
+        name       : "PC Member",
         conference : {
           name : "MSR 2027 — Mining Challenge",
           url  : "https://2027.msrconf.org/committee/msr-2027-mining-challenge-mining-challenge",
